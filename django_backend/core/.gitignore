@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Django
+media/
+staticfiles/
+db.sqlite3
+
+# FastAPI temp files
+fastapi_service/temp/
+
+# Whisper model cache (VERY IMPORTANT)
+.cache/
+*.pt
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
